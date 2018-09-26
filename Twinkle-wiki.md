@@ -5,3 +5,7 @@ It took me a minute to think of how to map out the code to get the LEDs to play 
 Eventually I realized that these loops would play in sequence, one after the other, instead of simultaneously.  So I just had to designate half and quarter notes, including pauses between, to keep the rhythm of the song.  
 
 I think it would be interesting to use variable voltage to give a different feeling of attack and decay on the notes, so I used the variable output pins, thinking it would give me an opportunity to play with this in the future.
+
+You can watch the video of the finished product here:
+
+![](https://github.com/AMJ00/twinkle/blob/master/twinkle%20twinkle%20video.MOV)
